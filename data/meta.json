@@ -1,0 +1,40 @@
+{
+ "ursprung": {
+  "utm32": [
+   416640.245,
+   5534819.525
+  ],
+  "lon": 7.8378,
+  "lat": 49.9599,
+  "hoehe": 348.05
+ },
+ "raster": {
+  "weit": {
+   "west": -3300,
+   "nord": 6900,
+   "ost": 3600,
+   "sued": -3000,
+   "schritt": 20,
+   "nx": 346,
+   "ny": 496,
+   "faktor": 20
+  },
+  "nah": {
+   "west": -700,
+   "nord": 450,
+   "ost": 1250,
+   "sued": -900,
+   "schritt": 3,
+   "nx": 651,
+   "ny": 451,
+   "faktor": 20
+  }
+ },
+ "anzahl": {
+  "lod2_gebaeude": 2836,
+  "lod2_dreiecke": 67261,
+  "osm_gebaeude": 4956,
+  "wege": 2784,
+  "flaechen": 1057
+ }
+}
