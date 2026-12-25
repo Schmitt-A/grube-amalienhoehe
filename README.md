@@ -119,3 +119,38 @@ Die Fotos sind verkleinert. Bilder aus „Lebendiges Waldalgesheim“ sind aus d
 | `fotos/commons/schlamm14.webp` | Warnung am Schlammteich | Marion Halft | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.de) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Grube_Doktor_Geier_Amalienh%C3%B6he_Mannesmann_Schlammteich_Bruchteich_Waldalgesheim.JPG) |
 | `fotos/heimat/ruine14.webp` | Betriebsgebäude und Silo ohne Turm | Archiv der Heimatfreunde | mit Erlaubnis der Heimatfreunde Waldalgesheim | [Lebendiges Waldalgesheim Nr. 10, S. 30](https://heimatfreunde-waldalgesheim.de/wp-content/uploads/Magazine/LebendigesWaldalgesheim-Nr10-Einzelseiten.pdf#page=30) |
 | `fotos/heimat/maschine23.webp` | Maschinenhaus von Osten | Hartwig Haage | mit Erlaubnis der Heimatfreunde Waldalgesheim | [Lebendiges Waldalgesheim Nr. 12, S. 18](https://heimatfreunde-waldalgesheim.de/wp-content/uploads/Magazine/LebendigesWaldalgesheim-Nr12-Einzelseiten.pdf#page=18) |
+| `fotos/film/schwenk71.webp` | Die Zeche und der Ofenturm von Südosten | Rudi und Edith Michel | mit Genehmigung der Heimatfreunde Waldalgesheim | [Farbfilm „Grube Doktor Geier Waldalgesheim“, bearbeitet von Alfons Herbold (2007), kurze Fassung bei 0:13 Minuten](https://www.worldcat.org/title/filme-zum-bergwerk-dr-geier-amalienhohe-waldalgesheim/oclc/612854436) |
+| `fotos/film/vorplatz71.webp` | Der Parkplatz vor der Zeche | Rudi und Edith Michel | mit Genehmigung der Heimatfreunde Waldalgesheim | [Farbfilm „Grube Doktor Geier Waldalgesheim“, bearbeitet von Alfons Herbold (2007), lange Fassung bei 0:28 Minuten](https://www.worldcat.org/title/filme-zum-bergwerk-dr-geier-amalienhohe-waldalgesheim/oclc/612854436) |
+| `fotos/film/zechenhof71.webp` | Käfer im Ehrenhof | Rudi und Edith Michel | mit Genehmigung der Heimatfreunde Waldalgesheim | [Farbfilm „Grube Doktor Geier Waldalgesheim“, bearbeitet von Alfons Herbold (2007), lange Fassung bei 1:03 Minuten](https://www.worldcat.org/title/filme-zum-bergwerk-dr-geier-amalienhohe-waldalgesheim/oclc/612854436) |
+| `fotos/film/teufenzeiger71.webp` | Teufenzeiger der Fördermaschine | Rudi und Edith Michel | mit Genehmigung der Heimatfreunde Waldalgesheim | [Farbfilm „Grube Doktor Geier Waldalgesheim“, bearbeitet von Alfons Herbold (2007), kurze Fassung bei 14:10 Minuten](https://www.worldcat.org/title/filme-zum-bergwerk-dr-geier-amalienhohe-waldalgesheim/oclc/612854436) |
+| `fotos/film/marke01.webp` | Marke 1200 im Fels | Urheber unbekannt | mit Genehmigung der Heimatfreunde Waldalgesheim | [Video „Stollengang“ bei 0:40 Minuten](https://www.worldcat.org/title/filme-zum-bergwerk-dr-geier-amalienhohe-waldalgesheim/oclc/612854436) |
+
+## Filmausschnitte
+
+Kurze Ausschnitte ohne Ton, mit Genehmigung der Heimatfreunde Waldalgesheim. Alle Rechte bleiben bei den Urhebern.
+
+| Datei | Titel | Film |
+|---|---|---|
+| `filme/schwenk.mp4` | Schwenk über das Werk | Rudi und Edith Michel, 1971, bearbeitet von Alfons Herbold (2007) |
+| `filme/vorplatz.mp4` | Auf dem Parkplatz vor der Zeche | Rudi und Edith Michel, 1971, bearbeitet von Alfons Herbold (2007) |
+| `filme/hof.mp4` | Im Ehrenhof | Rudi und Edith Michel, 1971, bearbeitet von Alfons Herbold (2007) |
+| `filme/kaue.mp4` | In der Waschkaue | Rudi und Edith Michel, 1971, bearbeitet von Alfons Herbold (2007) |
+| `filme/einfahrt.mp4` | Einfahrt in den Schacht | Rudi und Edith Michel, 1971, bearbeitet von Alfons Herbold (2007) |
+| `filme/maschine.mp4` | Die Fördermaschine läuft | Rudi und Edith Michel, 1971, bearbeitet von Alfons Herbold (2007) |
+| `filme/schmiede.mp4` | Schmiede | Rudi und Edith Michel, 1971, bearbeitet von Alfons Herbold (2007) |
+| `filme/saege.mp4` | Grubenholz sägen | Rudi und Edith Michel, 1971, bearbeitet von Alfons Herbold (2007) |
+| `filme/brennen.mp4` | Schneiden mit der Flamme | Rudi und Edith Michel, 1971, bearbeitet von Alfons Herbold (2007) |
+| `filme/bohren.mp4` | Bohren von Hand | Rudi und Edith Michel, 1971, bearbeitet von Alfons Herbold (2007) |
+| `filme/bohrwagen.mp4` | Bohrwagen mit Fernsteuerung | Rudi und Edith Michel, 1971, bearbeitet von Alfons Herbold (2007) |
+| `filme/lader.mp4` | Radlader im Dolomit | Rudi und Edith Michel, 1971, bearbeitet von Alfons Herbold (2007) |
+| `filme/zug.mp4` | Ein Zug voller Dolomit | Rudi und Edith Michel, 1971, bearbeitet von Alfons Herbold (2007) |
+| `filme/kippen.mp4` | Die Wagen kippen aus | Rudi und Edith Michel, 1971, bearbeitet von Alfons Herbold (2007) |
+| `filme/abbau.mp4` | Erz lösen | Rudi und Edith Michel, 1971, bearbeitet von Alfons Herbold (2007) |
+| `filme/rolle.mp4` | Erz aus der Schurre ziehen | Rudi und Edith Michel, 1971, bearbeitet von Alfons Herbold (2007) |
+| `filme/ausbau.mp4` | Ausbau mit Holz und Stahl | Rudi und Edith Michel, 1971, bearbeitet von Alfons Herbold (2007) |
+| `filme/wagen.mp4` | Förderwagen von Hand | Rudi und Edith Michel, 1971, bearbeitet von Alfons Herbold (2007) |
+| `filme/fuellort.mp4` | Am Füllort | Rudi und Edith Michel, 1971, bearbeitet von Alfons Herbold (2007) |
+| `filme/rhein-wasser.mp4` | Schienen im Grubenwasser | Urheber unbekannt, um 2001 |
+| `filme/rhein-mauerwerk.mp4` | Risse im Gewölbe | Urheber unbekannt, um 2001 |
+| `filme/rhein-gang.mp4` | Durch den Stollen | Urheber unbekannt, um 2001 |
+| `filme/rhein-fels.mp4` | Rotes Gestein | Urheber unbekannt, um 2001 |
